@@ -1,0 +1,14 @@
+[package]
+name = "nfs-map"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sqlite = "0.37.0"
+rayon = "1.11.0"
+osmpbf = "0.3"
+image = "0.25.9"
+imageproc = "0.25.0"
+bincode = "2.0.1"
+eframe = "0.33.3"
+speedy2d = "2.1.0"
